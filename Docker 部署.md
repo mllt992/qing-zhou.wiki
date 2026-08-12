@@ -32,9 +32,9 @@ docker run -d --name qingzhou --restart unless-stopped \
 
 ```bash
 # 单架构
-docker build --build-arg VERSION=v0.2.7 -t qingzhou .
+docker build --build-arg VERSION=v0.2.38 -t qingzhou .
 # 多架构
-docker buildx build --platform linux/amd64,linux/arm64 --build-arg VERSION=v0.2.7 -t qingzhou .
+docker buildx build --platform linux/amd64,linux/arm64 --build-arg VERSION=v0.2.38 -t qingzhou .
 ```
 
 或在 compose 里注释掉 `image:`、放开 `build: .`。
